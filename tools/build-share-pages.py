@@ -75,7 +75,7 @@ def make_card(slug,title,desc,kicker,accent):
     snowflake(dr,1063,477,34,'#e5efed',3)
     dr.ellipse((966,282,1040,356),outline='#f5faf9',width=2)
     dr.text((76,72),'SNOW GUIDE',font=font(39,True),fill='#345f66',spacing=2)
-    dr.text((78,125),'Snow Man 非公式ファンガイド',font=font(21),fill='#61787c')
+    dr.text((78,125),'Snow Manの音楽応援ガイド（非公式）',font=font(21),fill='#61787c')
     dr.line((78,169,832,169),fill='#d8e7e4',width=2)
     dr.text((78,191),kicker,font=font(24,True),fill='#52797b')
     # Main heading: fit up to two lines with generous separation.
